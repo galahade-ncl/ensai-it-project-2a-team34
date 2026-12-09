@@ -243,3 +243,20 @@ class AuditService:
         AuditService().update(audit)
 
         return audit
+
+    @log
+    def delete(self, audit: Audit) -> bool:
+        """
+        Delete a audit.
+
+        Parameters
+        ----------
+        audit : Audit
+            Audit to delete.
+
+        Returns
+        -------
+        bool
+            True if the deletion was successful, False otherwise.
+        """
+        return AuditDao().delete(audit)

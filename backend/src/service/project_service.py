@@ -5,6 +5,7 @@ from business_object.project import Project
 from business_object.user import User
 from dao.audit_dao import AuditDao
 from dao.project_dao import ProjectDao
+from service.audit_service import AuditService
 from utils.log_utils import log
 from utils.security import encode_secret_key, generate_secret_HMAC_key, generate_signature
 
@@ -90,23 +91,6 @@ class ProjectService:
         """
         return project if ProjectDao().update(project) else None
 
-    @log
-    def delete(self, project: Project) -> bool:
-        """
-        Delete a project.
-
-        Parameters
-        ----------
-        project : Project
-            Project to delete.
-
-        Returns
-        -------
-        bool
-            True if the deletion was successful, False otherwise.
-        """
-        return ProjectDao().delete(project)
-
     # @log
     # def get_secretHMACkey(id_project: int) -> bytes:
     #     """DOC A FAIRE"""
@@ -158,6 +142,26 @@ class ProjectService:
         if not project:
             return None
         return AuditDao().list_all_audit(project)
+
+    @log
+    def delete(self, project: Project) -> bool:
+        """
+        Delete a project.
+
+        Parameters
+        ----------
+        project : Project
+            Project to delete.
+
+        Returns
+        -------
+        bool
+            True if the deletion was successful, False otherwise.
+        """
+        list_audit = self.list_all_audit(project.id_project) or []
+        for audit in list_audit:
+            AuditService().delete(audit)
+        return ProjectDao().delete(project)
 
     @log
     def regenerate_secret_key(self, project: Project) -> str | None:
