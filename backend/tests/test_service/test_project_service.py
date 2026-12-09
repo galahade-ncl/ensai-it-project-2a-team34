@@ -17,7 +17,7 @@ from utils.security import generate_signature
 @pytest.fixture(autouse=True)
 def reset_dao_singleton():
     yield
-    # Nettoyage après chaque test
+    # Cleaning after each test
     ProjectDao._instances.clear()
 
 

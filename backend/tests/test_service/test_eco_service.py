@@ -12,7 +12,7 @@ DEFAULT_DEPTH = 10
 
 
 def code_file(source):
-    """Utilitaire : faux CodeFile (seul l'attribut content est lu par EcoService)"""
+    """Utility: invalid CodeFile (only the “content” attribute is read by EcoService)"""
     content = dedent(source).strip() if isinstance(source, str) else source
     return SimpleNamespace(content=content)
 
@@ -157,7 +157,7 @@ def test_is_recursive_call(call_source, function_name, expected):
 
 
 def summarize(antipattern) -> tuple:
-    """Résume un anti-pattern en (type, ligne, détail) pour le comparer facilement"""
+    """Summarize an anti-pattern using (type, line, detail) to make it easy to compare"""
     kind = type(antipattern).__name__
     detail = antipattern.depth if kind == "NestedLoop" else antipattern.function_name
     return (kind, antipattern.line, detail)
