@@ -1,0 +1,280 @@
+{
+    "_meta": {
+        "hash": {
+            "sha256": "97fce04eb4a871b0d7d322f4d2024513efa0ef116df60a10b189edd94624e673"
+        },
+        "pipfile-spec": 6,
+        "requires": {
+            "python_version": "3.8"
+        },
+        "sources": [
+            {
+                "name": "pypi",
+                "url": "https://pypi.org/simple",
+                "verify_ssl": true
+            }
+        ]
+    },
+    "default": {
+        "certifi": {
+            "hashes": [
+                "sha256:a2a968716a3b4e35a403e565cbb394eb52e31681d5f4a3663869f3505d45d2dc",
+                "sha256:40d70bc05873c8db5fc31ca6e20ebdf775cfdc4bea5061f282f61174a5e3b1f6"
+            ],
+            "index": "pypi",
+            "version": "==2018.8.24"
+        },
+        "chardet": {
+            "hashes": [
+                "sha256:3c619193b5e4cbdcb634504505729bf4e9331ff79b7757433c5abeec58c91cac",
+                "sha256:8562f7e5f59051462fe8cbb3da48aabc6f0e537a1e77b3d2abdf32dd3894374d"
+            ],
+            "index": "pypi",
+            "version": "==3.0.4"
+        },
+        "click": {
+            "hashes": [
+                "sha256:d6d3a20a1339918b86c768a8513c0492cef271f231ad0bd6426b4359ec0f67fd",
+                "sha256:5c8fbb03d6e7ccca4068fa05ab50c5f97c916fd8bf53b2e21666bb93c0ef2ca8"
+            ],
+            "index": "pypi",
+            "markers": "platform_system == \"Windows\"",
+            "version": "==8.1.7"
+        },
+        "colorama": {
+            "hashes": [
+                "sha256:a279647b28644ffbe817b320b0e3a7455959f206f65ca0b4745d0610c57fa7ef",
+                "sha256:0d5a563125123a5cb66805e73c23e0547a4dfff37a416470d25cb1ad463f0a47"
+            ],
+            "index": "pypi",
+            "markers": "platform_system == \"Windows\"",
+            "version": "==0.4.6"
+        },
+        "django": {
+            "hashes": [
+                "sha256:1673488af67b4a73a9f5980a535165578e6425f7ee49120854ab5c53c00cb32f",
+                "sha256:9c5e2897651dfbc22fb6b324d97eb7c889adbb4fe9960cffc1291a654375637f"
+            ],
+            "index": "pypi",
+            "version": "==2.2.0"
+        },
+        "flask": {
+            "hashes": [
+                "sha256:2373b674363c56275a35afbfe2ea4bdacf114ddffacebd567141c07be1502611",
+                "sha256:466f0620bd16fd443adeebedefb86adb447bddfb42318c0066e7bac590f0367d"
+            ],
+            "index": "pypi",
+            "version": "==0.12.2"
+        },
+        "gnureadline": {
+            "hashes": [
+                "sha256:dfc538b7ebaa7980815a87dd0f2f6570e460453244444f762d9bf690be477c6f",
+                "sha256:682f111b31042bc59692fafa396ecec8c75ee96b2c2066e9f632fbf55769eeda"
+            ],
+            "index": "pypi",
+            "version": "==8.1.2"
+        },
+        "idna": {
+            "hashes": [
+                "sha256:3fb1ed964bf6d88d28586d3c0285538cc10585b14fe78e877ba3656826e9feb0",
+                "sha256:9155cfa42f8b94a52f677827d637f7289033bf33ffed89fa1aa64b502f544acc"
+            ],
+            "index": "pypi",
+            "version": "==2.7"
+        },
+        "itsdangerous": {
+            "hashes": [
+                "sha256:cb2919ff361c0b98881df22eaaac48671dc635814b6ec3e198c23ffdf68e081c",
+                "sha256:ab175a1cef8d7d73fef23035a9e5c2e98d985fa76fd5ab7e2b8a11eb0540491d"
+            ],
+            "index": "pypi",
+            "version": "==1.1.0"
+        },
+        "jinja2": {
+            "hashes": [
+                "sha256:0051445b95c33e3dd9f4009ea8c4f259c00fc77199ee30e5730482c9462c20e6",
+                "sha256:bd3cfa4565bb0561d9cfa52e113a9d76c4345d9c8582004e90da711c51ddcbc2"
+            ],
+            "index": "pypi",
+            "version": "==2.10"
+        },
+        "markdown-it-py": {
+            "hashes": [
+                "sha256:1e592b3739718884d3d20790aabc299088ef6eb772eb119d2d33108e2c209a87",
+                "sha256:02bf2cc0f86e05417f0f554a3422c699021629b0b0273d924a1b886ff49e1b42"
+            ],
+            "index": "pypi",
+            "version": "==3.0.0"
+        },
+        "markupsafe": {
+            "hashes": [
+                "sha256:fde8785cdd250a493ee4f89191e297295a217a141197bd1ec8f824ba4f50a78d",
+                "sha256:1bb54c58e45737e4dfb032198871c2f587802e1e2fa59e36390ed7aff8aad2d8"
+            ],
+            "index": "pypi",
+            "version": "==1.1.1"
+        },
+        "mdurl": {
+            "hashes": [
+                "sha256:66264ea9bf68297e0c34cb9237e17a7be6ad36217693907c1f67e4dd77075f30",
+                "sha256:65fa4d316ed5f806728cd959bbf6f8e89e510fa915d1feb7d085ddcae4c64246"
+            ],
+            "index": "pypi",
+            "version": "==0.1.2"
+        },
+        "mysql-connector-python": {
+            "hashes": [
+                "sha256:5bdb2dc23afd5953c46b004b53fa7fc3c3d1c9163195d64b941c4e8b6a5645a6",
+                "sha256:e22706f68b43c0b128c30a7cbc534882b7f85fafe8b9b78504b08080421b4f39"
+            ],
+            "index": "pypi",
+            "version": "==8.0.33"
+        },
+        "numpy": {
+            "hashes": [
+                "sha256:2bd36ea273371dfafc9e64a6da87405a9fafa54c7b8fdf1d0203f6314a08857f",
+                "sha256:2453e574c00ac722ea21511f32d9c1c1420a120862b2e26608137dd5621ef817"
+            ],
+            "index": "pypi",
+            "version": "==1.24.4"
+        },
+        "pillow": {
+            "hashes": [
+                "sha256:c463ab7081be07fbc5246d29a8bfe53d4f1fedc0ff126d1be122dd14d02086a4",
+                "sha256:936ddfb35476ea4a8420af0bc060c2c2cff041426213b13dc4ae3a9f135f4708"
+            ],
+            "index": "pypi",
+            "version": "==8.0.0"
+        },
+        "protobuf": {
+            "hashes": [
+                "sha256:8e680ed15a57e3d5c8a4cb90dc178ae177d4b6e4a5bd42da35a8297f831c785c",
+                "sha256:9a55bf9fb9067090709f5b05048dec19270b4c6934437600e2e60a74e5d309ce"
+            ],
+            "index": "pypi",
+            "version": "==3.20.3"
+        },
+        "pygments": {
+            "hashes": [
+                "sha256:6517b7ca89ba263616c0d088d32442917c2c38d4c7c6df4284f9cd9c523c677d",
+                "sha256:45252fae33962a21b24afd390aaa2976c9ff85e99d64344ae8732f41ce0c5ea2"
+            ],
+            "index": "pypi",
+            "version": "==2.17.2"
+        },
+        "pyqt5": {
+            "hashes": [
+                "sha256:bbcc7199862a07a2e1f685c1758734a345f56b616c409b1263499e9a6c8594f7",
+                "sha256:26df39da24b1d9f73dff38daa3713245ba73f8569053d68977858973cd0222b6"
+            ],
+            "index": "pypi",
+            "version": "==5.15.9"
+        },
+        "pyqt5-qt5": {
+            "hashes": [
+                "sha256:793a00d3a228603d4402c74895bba27cf32b37f7b728e55eb939691a111944e0",
+                "sha256:67b2acb21b5eb85ebb324b9745f448b6cfcc40b407216d2ceb70676a793b1b59"
+            ],
+            "index": "pypi",
+            "version": "==5.15.2"
+        },
+        "pyqt5-sip": {
+            "hashes": [
+                "sha256:9aa6ff0c920341727f96664de923b3fad40a9044c69eaa96f1c9ba7eddc47850",
+                "sha256:9e8bbaa2f58f063d56c67045741dca9a8453813052c778816ed838b67887b28d"
+            ],
+            "index": "pypi",
+            "version": "==12.12.2"
+        },
+        "pytz": {
+            "hashes": [
+                "sha256:1827c632330bfb6ab10de587a573ad766344f1c9cf19196d2ad3167b0cd5a75f",
+                "sha256:a059065824773085e46698d39104c491981f92b64714054f090117eb620cd823"
+            ],
+            "index": "pypi",
+            "version": "==2023.3"
+        },
+        "pyyaml": {
+            "hashes": [
+                "sha256:e6ad270930c426d787681f9dd1522cf765ae258b5c555afa90211d934b857584",
+                "sha256:514d04f70daa1af7b34cd21128e514e722c243d17ef012efaf78b7e4431e0b7b"
+            ],
+            "index": "pypi",
+            "version": "==5.3.1"
+        },
+        "requests": {
+            "hashes": [
+                "sha256:427787aab9b9a16b4c80041e58a8a49a3885e1c983e71dcfc03f7e080033a867",
+                "sha256:720bb3eaebc4adb866f487e2f2d8870f2ab196f41049e6581267401e520d09bf"
+            ],
+            "index": "pypi",
+            "version": "==2.19.1"
+        },
+        "rich": {
+            "hashes": [
+                "sha256:926c219a1f7c98cfc31e5847a0984faf113d08ddeb2f2f059d20293d438b25e3",
+                "sha256:5bcf2cf54ef29c40ab62949aa7ef4949f661a02662e7cfe503f761bfc7e36b4b"
+            ],
+            "index": "pypi",
+            "version": "==13.7.1"
+        },
+        "sqlparse": {
+            "hashes": [
+                "sha256:ccbd11ed3def07bd8de8ada1da500b0fda9e73fc39056dfd3ac98a5b1345e896",
+                "sha256:cf984e9ac01fe9de135946805cc895e66f4982606b6f7521ba7cbcd53279cddc"
+            ],
+            "index": "pypi",
+            "version": "==0.4.4"
+        },
+        "urllib3": {
+            "hashes": [
+                "sha256:549ad3d83079cdf9e90bfa060a1435f9b9eeb62c5d16f376ae9a1238091ab070",
+                "sha256:3cedb0ddb22a1074b7787f6213934ade6e153543dfb1a95ef269f3aa1a0646e8"
+            ],
+            "index": "pypi",
+            "version": "==1.24.1"
+        },
+        "werkzeug": {
+            "hashes": [
+                "sha256:ea16b194351d32fd7b82d802e557f08407b44be0ce91cf26475d9044676079fa",
+                "sha256:12eb9dd27a1b734bb0c7a2f130230f9a46b1ffe649e2e8486d275ba210326d9c"
+            ],
+            "index": "pypi",
+            "version": "==0.16.1"
+        }
+    },
+    "develop": {
+        "iniconfig": {
+            "hashes": [
+                "sha256:c6ee6c63983e6d892a7a5cb51735470149bddba4d3ef64fe407a02ad741a5ae7",
+                "sha256:bdfd4e2842f4296c163003f708f8219a138220dbe419c072b5741b1726474238"
+            ],
+            "index": "pypi",
+            "version": "==2.0.0"
+        },
+        "packaging": {
+            "hashes": [
+                "sha256:56ea73be383d32b744c2484f9bc76e0f9b454bd985357cafb8d135741cc82a42",
+                "sha256:c38a45619923196e618b8cb23149d4a6ccdcfd41244cfa8b75096e7c0d165fa6"
+            ],
+            "index": "pypi",
+            "version": "==23.2"
+        },
+        "pluggy": {
+            "hashes": [
+                "sha256:2d2a0da2e9b9b901309a87dd5c4c6b20fa9089f6183bc19ab55586b69c13dcd9",
+                "sha256:6b087d912b1f6d0130f16ba773d6f7d6310478fd0a8968b2e04a663b946aff7b"
+            ],
+            "index": "pypi",
+            "version": "==1.3.0"
+        },
+        "pytest": {
+            "hashes": [
+                "sha256:7c2bbab82278de7336f68e0dddc1b7a48c2c4d00daa6e878e114c2260dad0af1",
+                "sha256:bfeb45ca7b7e9ca14f3a4df6382579b12bb8ffd789bf73df8176d46d8002a663"
+            ],
+            "index": "pypi",
+            "version": "==7.4.4"
+        }
+    }
+}

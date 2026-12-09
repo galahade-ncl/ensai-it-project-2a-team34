@@ -13,7 +13,7 @@ default_id = st.session_state.get("audit_project_id", 1)
 id_project = st.number_input("Project ID", min_value=1, step=1, value=int(default_id))
 qualitygate_type = st.selectbox("Quality gate", ["eco", "security", "global"])
 code_file = st.file_uploader("Code file")
-dep_file = st.file_uploader("Dependency file", type=["txt", "json", "xml", "toml"])
+dep_file = st.file_uploader("Dependency file", type=["txt", "json", "xml", "toml", "lock"])
 signature = "".join(st.text_input("HMAC signature of the two files").split()).strip("\"'")
 st.caption("You can compute the signature from the Projects page.")
 
