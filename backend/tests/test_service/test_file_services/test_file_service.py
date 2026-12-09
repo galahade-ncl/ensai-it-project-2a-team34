@@ -7,13 +7,6 @@ from src.business_object.file.codefile import CodeFile
 from src.business_object.file.dependencyfile import DependencyFile
 from src.service.file_services.file_service import FileService
 
-# @pytest.fixture(autouse=True)
-# def reset_dao_singleton():
-#     yield
-#     # Nettoyage après chaque test
-#     FileDao._instances.clear()
-
-
 # For the list_all_by_project test
 file_list_project_michel = [
     CodeFile(
@@ -156,6 +149,3 @@ def test_parse_dependencies_failed():
     # THEN
     with pytest.raises(ValueError):
         FileService().parse_dependencies(dependencyfile)
-
-
-# manque get_content (je sais pas si on les garde cette méthode), parse_ast
